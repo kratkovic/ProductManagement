@@ -1,0 +1,326 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HPVictus\\source\\repos\\ProductManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{993FBCAE-F095-4824-8DD0-EE08139460A9}|Project.WebAPI\\Project.WebAPI.csproj|c:\\users\\hpvictus\\source\\repos\\productmanagement\\project.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{993FBCAE-F095-4824-8DD0-EE08139460A9}|Project.WebAPI\\Project.WebAPI.csproj|solutionrelative:project.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{993FBCAE-F095-4824-8DD0-EE08139460A9}|Project.WebAPI\\Project.WebAPI.csproj|c:\\users\\hpvictus\\source\\repos\\productmanagement\\project.webapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{993FBCAE-F095-4824-8DD0-EE08139460A9}|Project.WebAPI\\Project.WebAPI.csproj|solutionrelative:project.webapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{993FBCAE-F095-4824-8DD0-EE08139460A9}|Project.WebAPI\\Project.WebAPI.csproj|c:\\users\\hpvictus\\source\\repos\\productmanagement\\project.webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{993FBCAE-F095-4824-8DD0-EE08139460A9}|Project.WebAPI\\Project.WebAPI.csproj|solutionrelative:project.webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{993FBCAE-F095-4824-8DD0-EE08139460A9}|Project.WebAPI\\Project.WebAPI.csproj|c:\\users\\hpvictus\\source\\repos\\productmanagement\\project.webapi\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{993FBCAE-F095-4824-8DD0-EE08139460A9}|Project.WebAPI\\Project.WebAPI.csproj|solutionrelative:project.webapi\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{993FBCAE-F095-4824-8DD0-EE08139460A9}|Project.WebAPI\\Project.WebAPI.csproj|c:\\users\\hpvictus\\source\\repos\\productmanagement\\project.webapi\\project.webapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{993FBCAE-F095-4824-8DD0-EE08139460A9}|Project.WebAPI\\Project.WebAPI.csproj|solutionrelative:project.webapi\\project.webapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{993FBCAE-F095-4824-8DD0-EE08139460A9}|Project.WebAPI\\Project.WebAPI.csproj|c:\\users\\hpvictus\\source\\repos\\productmanagement\\project.webapi\\project.webapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{993FBCAE-F095-4824-8DD0-EE08139460A9}|Project.WebAPI\\Project.WebAPI.csproj|solutionrelative:project.webapi\\project.webapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{993FBCAE-F095-4824-8DD0-EE08139460A9}|Project.WebAPI\\Project.WebAPI.csproj|c:\\users\\hpvictus\\source\\repos\\productmanagement\\project.webapi\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{993FBCAE-F095-4824-8DD0-EE08139460A9}|Project.WebAPI\\Project.WebAPI.csproj|solutionrelative:project.webapi\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{993FBCAE-F095-4824-8DD0-EE08139460A9}|Project.WebAPI\\Project.WebAPI.csproj|c:\\users\\hpvictus\\source\\repos\\productmanagement\\project.webapi\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{993FBCAE-F095-4824-8DD0-EE08139460A9}|Project.WebAPI\\Project.WebAPI.csproj|solutionrelative:project.webapi\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD7AD228-37CA-4D30-92BD-F034ABD9823A}|Project.Service\\Project.Service.csproj|c:\\users\\hpvictus\\source\\repos\\productmanagement\\project.service\\services\\queryableextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD7AD228-37CA-4D30-92BD-F034ABD9823A}|Project.Service\\Project.Service.csproj|solutionrelative:project.service\\services\\queryableextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD7AD228-37CA-4D30-92BD-F034ABD9823A}|Project.Service\\Project.Service.csproj|c:\\users\\hpvictus\\source\\repos\\productmanagement\\project.service\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD7AD228-37CA-4D30-92BD-F034ABD9823A}|Project.Service\\Project.Service.csproj|solutionrelative:project.service\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD7AD228-37CA-4D30-92BD-F034ABD9823A}|Project.Service\\Project.Service.csproj|c:\\users\\hpvictus\\source\\repos\\productmanagement\\project.service\\services\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD7AD228-37CA-4D30-92BD-F034ABD9823A}|Project.Service\\Project.Service.csproj|solutionrelative:project.service\\services\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD7AD228-37CA-4D30-92BD-F034ABD9823A}|Project.Service\\Project.Service.csproj|c:\\users\\hpvictus\\source\\repos\\productmanagement\\project.service\\services\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD7AD228-37CA-4D30-92BD-F034ABD9823A}|Project.Service\\Project.Service.csproj|solutionrelative:project.service\\services\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD7AD228-37CA-4D30-92BD-F034ABD9823A}|Project.Service\\Project.Service.csproj|c:\\users\\hpvictus\\source\\repos\\productmanagement\\project.service\\services\\common.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD7AD228-37CA-4D30-92BD-F034ABD9823A}|Project.Service\\Project.Service.csproj|solutionrelative:project.service\\services\\common.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD7AD228-37CA-4D30-92BD-F034ABD9823A}|Project.Service\\Project.Service.csproj|c:\\users\\hpvictus\\source\\repos\\productmanagement\\project.service\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD7AD228-37CA-4D30-92BD-F034ABD9823A}|Project.Service\\Project.Service.csproj|solutionrelative:project.service\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD7AD228-37CA-4D30-92BD-F034ABD9823A}|Project.Service\\Project.Service.csproj|c:\\users\\hpvictus\\source\\repos\\productmanagement\\project.service\\entities\\productcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD7AD228-37CA-4D30-92BD-F034ABD9823A}|Project.Service\\Project.Service.csproj|solutionrelative:project.service\\entities\\productcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD7AD228-37CA-4D30-92BD-F034ABD9823A}|Project.Service\\Project.Service.csproj|c:\\users\\hpvictus\\source\\repos\\productmanagement\\project.service\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD7AD228-37CA-4D30-92BD-F034ABD9823A}|Project.Service\\Project.Service.csproj|solutionrelative:project.service\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD7AD228-37CA-4D30-92BD-F034ABD9823A}|Project.Service\\Project.Service.csproj|c:\\users\\hpvictus\\source\\repos\\productmanagement\\project.service\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD7AD228-37CA-4D30-92BD-F034ABD9823A}|Project.Service\\Project.Service.csproj|solutionrelative:project.service\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD7AD228-37CA-4D30-92BD-F034ABD9823A}|Project.Service\\Project.Service.csproj|c:\\users\\hpvictus\\source\\repos\\productmanagement\\project.service\\project.service.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{BD7AD228-37CA-4D30-92BD-F034ABD9823A}|Project.Service\\Project.Service.csproj|solutionrelative:project.service\\project.service.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{993FBCAE-F095-4824-8DD0-EE08139460A9}|Project.WebAPI\\Project.WebAPI.csproj|c:\\users\\hpvictus\\source\\repos\\productmanagement\\project.webapi\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{993FBCAE-F095-4824-8DD0-EE08139460A9}|Project.WebAPI\\Project.WebAPI.csproj|solutionrelative:project.webapi\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Project.WebAPI.csproj",
+              "DocumentMoniker": "C:\\Users\\HPVictus\\source\\repos\\ProductManagement\\Project.WebAPI\\Project.WebAPI.csproj",
+              "RelativeDocumentMoniker": "Project.WebAPI\\Project.WebAPI.csproj",
+              "ToolTip": "C:\\Users\\HPVictus\\source\\repos\\ProductManagement\\Project.WebAPI\\Project.WebAPI.csproj",
+              "RelativeToolTip": "Project.WebAPI\\Project.WebAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-17T09:45:21.283Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\HPVictus\\source\\repos\\ProductManagement\\Project.WebAPI\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "Project.WebAPI\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\HPVictus\\source\\repos\\ProductManagement\\Project.WebAPI\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "Project.WebAPI\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAowAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T18:45:25.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\HPVictus\\source\\repos\\ProductManagement\\Project.WebAPI\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "Project.WebAPI\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\HPVictus\\source\\repos\\ProductManagement\\Project.WebAPI\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "Project.WebAPI\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAB8AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T10:21:45.666Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HPVictus\\source\\repos\\ProductManagement\\Project.WebAPI\\Program.cs",
+              "RelativeDocumentMoniker": "Project.WebAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\HPVictus\\source\\repos\\ProductManagement\\Project.WebAPI\\Program.cs",
+              "RelativeToolTip": "Project.WebAPI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T18:56:17.525Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\HPVictus\\source\\repos\\ProductManagement\\Project.WebAPI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Project.WebAPI\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\HPVictus\\source\\repos\\ProductManagement\\Project.WebAPI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Project.WebAPI\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-20T21:07:38.473Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "C:\\Users\\HPVictus\\source\\repos\\ProductManagement\\Project.WebAPI\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "Project.WebAPI\\Controllers\\CategoriesController.cs",
+              "ToolTip": "C:\\Users\\HPVictus\\source\\repos\\ProductManagement\\Project.WebAPI\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "Project.WebAPI\\Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAAAFQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T18:39:43.38Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\HPVictus\\source\\repos\\ProductManagement\\Project.WebAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "Project.WebAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\HPVictus\\source\\repos\\ProductManagement\\Project.WebAPI\\appsettings.json",
+              "RelativeToolTip": "Project.WebAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-11T19:05:00.825Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Project.WebAPI.http",
+              "DocumentMoniker": "C:\\Users\\HPVictus\\source\\repos\\ProductManagement\\Project.WebAPI\\Project.WebAPI.http",
+              "RelativeDocumentMoniker": "Project.WebAPI\\Project.WebAPI.http",
+              "ToolTip": "C:\\Users\\HPVictus\\source\\repos\\ProductManagement\\Project.WebAPI\\Project.WebAPI.http",
+              "RelativeToolTip": "Project.WebAPI\\Project.WebAPI.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-01-17T10:17:59.693Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "QueryableExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\HPVictus\\source\\repos\\ProductManagement\\Project.Service\\Services\\QueryableExtensions.cs",
+              "RelativeDocumentMoniker": "Project.Service\\Services\\QueryableExtensions.cs",
+              "ToolTip": "C:\\Users\\HPVictus\\source\\repos\\ProductManagement\\Project.Service\\Services\\QueryableExtensions.cs",
+              "RelativeToolTip": "Project.Service\\Services\\QueryableExtensions.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAgwAkAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T18:48:11.638Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\HPVictus\\source\\repos\\ProductManagement\\Project.Service\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "Project.Service\\Services\\ProductService.cs",
+              "ToolTip": "C:\\Users\\HPVictus\\source\\repos\\ProductManagement\\Project.Service\\Services\\ProductService.cs",
+              "RelativeToolTip": "Project.Service\\Services\\ProductService.cs",
+              "ViewState": "AgIAAH4AAAAAAAAAAAAowFgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T18:56:31.905Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "C:\\Users\\HPVictus\\source\\repos\\ProductManagement\\Project.Service\\Services\\IProductService.cs",
+              "RelativeDocumentMoniker": "Project.Service\\Services\\IProductService.cs",
+              "ToolTip": "C:\\Users\\HPVictus\\source\\repos\\ProductManagement\\Project.Service\\Services\\IProductService.cs",
+              "RelativeToolTip": "Project.Service\\Services\\IProductService.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAiwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T12:39:31.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ICategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\HPVictus\\source\\repos\\ProductManagement\\Project.Service\\Services\\ICategoryService.cs",
+              "RelativeDocumentMoniker": "Project.Service\\Services\\ICategoryService.cs",
+              "ToolTip": "C:\\Users\\HPVictus\\source\\repos\\ProductManagement\\Project.Service\\Services\\ICategoryService.cs",
+              "RelativeToolTip": "Project.Service\\Services\\ICategoryService.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwBIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T18:53:42.173Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Common.cs",
+              "DocumentMoniker": "C:\\Users\\HPVictus\\source\\repos\\ProductManagement\\Project.Service\\Services\\Common.cs",
+              "RelativeDocumentMoniker": "Project.Service\\Services\\Common.cs",
+              "ToolTip": "C:\\Users\\HPVictus\\source\\repos\\ProductManagement\\Project.Service\\Services\\Common.cs",
+              "RelativeToolTip": "Project.Service\\Services\\Common.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T18:52:31.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\HPVictus\\source\\repos\\ProductManagement\\Project.Service\\Services\\CategoryService.cs",
+              "RelativeDocumentMoniker": "Project.Service\\Services\\CategoryService.cs",
+              "ToolTip": "C:\\Users\\HPVictus\\source\\repos\\ProductManagement\\Project.Service\\Services\\CategoryService.cs",
+              "RelativeToolTip": "Project.Service\\Services\\CategoryService.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T12:39:23.057Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ProductCategory.cs",
+              "DocumentMoniker": "C:\\Users\\HPVictus\\source\\repos\\ProductManagement\\Project.Service\\Entities\\ProductCategory.cs",
+              "RelativeDocumentMoniker": "Project.Service\\Entities\\ProductCategory.cs",
+              "ToolTip": "C:\\Users\\HPVictus\\source\\repos\\ProductManagement\\Project.Service\\Entities\\ProductCategory.cs",
+              "RelativeToolTip": "Project.Service\\Entities\\ProductCategory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T12:39:21.052Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\HPVictus\\source\\repos\\ProductManagement\\Project.Service\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "Project.Service\\Entities\\Product.cs",
+              "ToolTip": "C:\\Users\\HPVictus\\source\\repos\\ProductManagement\\Project.Service\\Entities\\Product.cs",
+              "RelativeToolTip": "Project.Service\\Entities\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T12:39:18.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\HPVictus\\source\\repos\\ProductManagement\\Project.Service\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Project.Service\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\HPVictus\\source\\repos\\ProductManagement\\Project.Service\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Project.Service\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T12:39:40.073Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Project.Service.csproj",
+              "DocumentMoniker": "C:\\Users\\HPVictus\\source\\repos\\ProductManagement\\Project.Service\\Project.Service.csproj",
+              "RelativeDocumentMoniker": "Project.Service\\Project.Service.csproj",
+              "ToolTip": "C:\\Users\\HPVictus\\source\\repos\\ProductManagement\\Project.Service\\Project.Service.csproj",
+              "RelativeToolTip": "Project.Service\\Project.Service.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-20T21:05:43.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\HPVictus\\source\\repos\\ProductManagement\\Project.WebAPI\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Project.WebAPI\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\HPVictus\\source\\repos\\ProductManagement\\Project.WebAPI\\appsettings.Development.json",
+              "RelativeToolTip": "Project.WebAPI\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-17T10:13:59.778Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
