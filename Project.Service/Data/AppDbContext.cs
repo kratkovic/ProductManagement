@@ -24,5 +24,11 @@ public class AppDbContext : DbContext
         modelBuilder.Entity<Product>()
             .Property(x => x.CreatedAt)
             .HasDefaultValueSql("GETUTCDATE()"); // SQL Server
+
+        modelBuilder.Entity<Product>()
+            .HasOne(p => p.Category)
+            .WithMany(c => c.Products)
+            .HasForeignKey(p => p.CategoryId)
+            .OnDelete(DeleteBehavior.Restrict);
     }
 }

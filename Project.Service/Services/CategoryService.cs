@@ -76,8 +76,23 @@ public sealed class CategoryService : ICategoryService
     {
         if (category is null) throw new ArgumentNullException(nameof(category));
 
+        category.Name = category.Name.Trim();
+
+        var exists = await _db.ProductCategories.AnyAsync(c => c.Name == category.Name, ct);
+        if (exists)
+            throw new ConflictException($"Category with name '{category.Name}' already exists.");
+
         _db.ProductCategories.Add(category);
-        await _db.SaveChangesAsync(ct);
+
+        try
+        {
+            await _db.SaveChangesAsync(ct);
+        }
+        catch (DbUpdateException ex) when (DbUpdateExceptionHelpers.IsUniqueViolation(ex))
+        {
+            throw new ConflictException($"Category with name '{category.Name}' already exists.", ex);
+        }
+
         return category;
     }
 

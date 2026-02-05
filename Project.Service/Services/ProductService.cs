@@ -136,6 +136,10 @@ public sealed class ProductService : IProductService
         var existing = await _db.Products.FirstOrDefaultAsync(x => x.Id == id, ct);
         if (existing is null) return false;
 
+        var hasProducts = await _db.Products.AnyAsync(p => p.CategoryId == id, ct);
+        if (hasProducts)
+            throw new ConflictException("Cannot delete category because it has products.");
+
         _db.Products.Remove(existing);
         await _db.SaveChangesAsync(ct);
         return true;
